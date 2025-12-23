@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Selenium / Browser profiles
+zomato_browser_profile/
+
+# Output data
+zomato_data/
+
+# OS files
+.DS_Store
+Thumbs.db
+
